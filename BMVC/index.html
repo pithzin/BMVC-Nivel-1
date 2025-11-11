@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadia.com - Encontre sua Estadia Perfeita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#">Estadia.com</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Destinos</a></li>
+                <li><a href="#">Sobre nós</a></li>
+                <li><a href="#" class="login-button">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Encontre a estadia dos seus sonhos</h1>
+            <p>Explore chalés, apartamentos e casas únicas em lugares incríveis.</p>
+        </section>
+
+        <section class="filters">
+            <h2>Filtrar por Cidade</h2>
+            <div class="filter-container">
+                <select id="city-filter">
+                    <option value="todas">Todas as cidades</option>
+                    <option value="Serra da Estrela">Serra da Estrela</option>
+                    <option value="Rio de Janeiro">Rio de Janeiro</option>
+                    <option value="São Paulo">São Paulo</option>
+                    <option value="Florianópolis">Florianópolis</option>
+                    <option value="Gramado">Gramado</option>
+                    <option value="Búzios">Búzios</option>
+                </select>
+                <button id="apply-filter">Aplicar Filtro</button>
+            </div>
+        </section>
+
+        <section class="listings">
+            <h2>Destinos Populares</h2>
+
+            <div class="listings-grid">
+                <article class="listing-card" data-city="Serra da Estrela">
+                    <img src="https://images.unsplash.com/photo-1551876245-8d1faa2cb3ed?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074" alt="Foto de um chalé nas montanhas">
+                    <div class="card-content">
+                        <h3>Chalé Aconchegante nas Montanhas</h3>
+                        <p>Serra da Estrela, Portugal</p>
+                        <p class="price">R$ 450,00 / noite</p>
+                        <button class="reserve-button" data-listing-id="1">Ver detalhes</button>
+                    </div>
+                </article>
+
+                <article class="listing-card" data-city="Rio de Janeiro">
+                    <img src="https://images.unsplash.com/photo-1646743853306-270cfc7af198?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Foto de um apartamento com vista para o mar">
+                    <div class="card-content">
+                        <h3>Apartamento Moderno com Vista Mar</h3>
+                        <p>Rio de Janeiro, Brasil</p>
+                        <p class="price">R$ 720,00 / noite</p>
+                        <button class="reserve-button" data-listing-id="2">Ver detalhes</button>
+                    </div>
+                </article>
+
+                <article class="listing-card" data-city="São Paulo">
+                    <img src="https://images.unsplash.com/photo-1509600110300-21b9d5fedeb7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Foto de uma casa de campo com piscina">
+                    <div class="card-content">
+                        <h3>Casa de Campo com Piscina</h3>
+                        <p>Interior de São Paulo, Brasil</p>
+                        <p class="price">R$ 980,00 / noite</p>
+                        <button class="reserve-button" data-listing-id="3">Ver detalhes</button>
+                    </div>
+                </article>
+
+                <article class="listing-card" data-city="Florianópolis">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Casa na praia em Florianópolis">
+                    <div class="card-content">
+                        <h3>Casa na Praia com Vista para o Mar</h3>
+                        <p>Florianópolis, Brasil</p>
+                        <p class="price">R$ 620,00 / noite</p>
+                        <button class="reserve-button" data-listing-id="4">Ver detalhes</button>
+                    </div>
+                </article>
+
+                <article class="listing-card" data-city="Gramado">
+                    <img src="https://images.unsplash.com/photo-1586375300773-8384e3e4916f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1174" alt="Chalé em Gramado">
+                    <div class="card-content">
+                        <h3>Chalé Romântico com Lareira</h3>
+                        <p>Gramado, Brasil</p>
+                        <p class="price">R$ 550,00 / noite</p>
+                        <button class="reserve-button" data-listing-id="5">Ver detalhes</button>
+                    </div>
+                </article>
+
+                <article class="listing-card" data-city="Búzios">
+                    <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1167" alt="Bangalô em Búzios">
+                    <div class="card-content">
+                        <h3>Bangalô Premium à Beira-Mar</h3>
+                        <p>Búzios, Brasil</p>
+                        <p class="price">R$ 890,00 / noite</p>
+                        <button class="reserve-button" data-listing-id="6">Ver detalhes</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Estadia.com - Todos os direitos reservados.</p>
+        <p>Projeto Acadêmico - BMVC I</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
